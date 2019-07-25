@@ -1,7 +1,7 @@
 ###### << [Course Homepage](https://github.com/Orthelious/PDCP_F19/wiki) | [Unit Two](https://github.com/Orthelious/PDCP_F19/wiki/Unit-Two-%E2%80%94-Making,-Taking,-Sharing-and-Stealing) >>
 
 # Building Blocks
-### _A primer on how to form a business and determining how your business works with others_
+### _A primer on how to form a business and determining how your business will work with others_
 
 # Introduction placeholder
 
