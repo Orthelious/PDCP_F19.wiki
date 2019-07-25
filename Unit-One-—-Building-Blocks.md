@@ -3,7 +3,7 @@
 
 # Introduction placeholder
 
-Topics
+Chapters
 1.  [Business Structures and Models](#bsm)
 1.  [Agency and Representation](#ANR)
 1.  [Human Resources, Employment and Labor Law](#hreall)
