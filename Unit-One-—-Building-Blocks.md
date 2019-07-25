@@ -3,19 +3,19 @@
 
 # Introduction placeholder
 
-Chapters
+**Chapters**
 1.  [Business Structures and Models](#bsm)
 1.  [Agency and Representation](#ANR)
 1.  [Human Resources, Employment and Labor Law](#hreall)
 1.  Self-Employment and Independent Contracting
 
-# <a name="bsm">1. Business Structures and Models</a>
-*Two sections in this lecture:*  
+## <a name="bsm">1. Business Structures and Models</a>
+*Two topics in this lecture:*  
 
 1. [Introduction to business structures and models](#ibsm)
 1. [Common business structures](#cbs)  
 
-## <a name="ibsm">Introduction to Business Structures and Models</a>
+### <a name="ibsm">Introduction to Business Structures and Models</a>
 ![](https://github.com/Orthelious/PDCP_Spring2019/blob/master/images/madmax_interaction.gif)
 
 You cannot conduct business in a vacuum. You *have* to interact with others. Understanding exactly *who* you are conducting business with is one of the first steps to empowering yourself in everyday business interactions.
@@ -26,7 +26,7 @@ To start making sense of things, we need to answer two initial questions:
 * What ***kind*** of business are we dealing with?
 * What does the business ***do***?
 
-### — Business Structures
+#### — Business Structures
 > What ***kind*** of business are we dealing with?
 
 Understanding how a business is structured helps understand what *kind* of business we are dealing with. 
@@ -44,7 +44,7 @@ can I raise money?” and “What taxes do I owe?”
 
 *What are some examples from creative practices?*
 
-### — Business Models
+#### — Business Models
 > What does the business ***do***?
 
 In its simplest form, a good business model literally tells us what a business's primary purpose and direction is. We're going to cover business models, and business plans, in-depth in *Unit E — Business Planning*. 
@@ -61,7 +61,7 @@ In its simplest form, a good business model literally tells us what a business's
 
 ***
 
-## <a name="cbs">Common Business Structures</a>  
+### <a name="cbs">Common Business Structures</a>  
 
 Time to get down to business! (groan. I'll see myself out). 
 
@@ -73,7 +73,7 @@ Time to get down to business! (groan. I'll see myself out).
 
 ...*but first*
 
-### // HOW TO DIFFERENTIATE BUSINESS STRUCTURES
+#### // HOW TO DIFFERENTIATE BUSINESS STRUCTURES
 ![](https://github.com/Orthelious/PDCP_Spring2019/blob/master/images/madmax_tellingapart.gif)
 
 All business structures can be identified by at least the following six elements:
