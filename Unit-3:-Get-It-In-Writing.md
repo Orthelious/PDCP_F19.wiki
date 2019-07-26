@@ -1,7 +1,6 @@
 ###### << Unit Two | Unit Four >>
 
-# Get It In Writing
-###### A primer on creating legal agreements. 
+# Get It In Writing — _A primer on creating legal agreements._ 
 
 
 **Chapters**
