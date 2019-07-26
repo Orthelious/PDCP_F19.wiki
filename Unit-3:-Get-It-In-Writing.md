@@ -1,6 +1,7 @@
 ###### << Unit Two | Unit Four >>
 
-# Coming to an Agreement
+# Get It In Writing
+###### A primer on creating legal agreements. 
 
 
 **Chapters**
