@@ -18,9 +18,10 @@
 1. [Common business structures](#cbs)  
 
 ### <a name="ibsm">Introduction to Business Structures and Models</a>
+You cannot conduct business in a vacuum. You *have* to interact with others.
 ![](https://github.com/Orthelious/PDCP_Spring2019/blob/master/images/madmax_interaction.gif)
 
-You cannot conduct business in a vacuum. You *have* to interact with others. Understanding exactly *who* you are conducting business with is one of the first steps to empowering yourself in everyday business interactions.
+Understanding exactly *who* you are conducting business with is one of the first steps to empowering yourself in everyday business interactions.
 
 
 To start making sense of things, we need to answer two initial questions:
