@@ -20,6 +20,7 @@
 ### <a name="ibsm">Introduction to Business Structures and Models</a>
 You cannot conduct business in a vacuum. You *have* to interact with others.
 ![](https://github.com/Orthelious/PDCP_Spring2019/blob/master/images/madmax_interaction.gif)
+![](https://media.giphy.com/media/Z3v2PCGa0eW9q/giphy.gif)
 
 Understanding exactly *who* you are conducting business with is one of the first steps to empowering yourself in everyday business interactions.
 
