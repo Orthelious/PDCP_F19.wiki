@@ -1,4 +1,6 @@
-# 60350 Course Syllabus
+# 60350 Professional Development for Creative Practices
+
+## Course Syllabus
   
 Carnegie Mellon Course Number: 60-350    
 Meeting Time: Fridays 1:30pm » 4:20pm  
