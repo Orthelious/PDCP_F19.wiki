@@ -33,7 +33,7 @@ College of Fine Arts, Room 111
 * Canvas — Assignment submission and grading
 * Email — General course updates
 
-### Course Description
+### C. Course Description
 ![](https://media.giphy.com/media/dv3vNNQX4eCek/giphy.gif)  
 
 This course is intended to expose students studying in creative fields to the basic principles, skills and functions of business used every day in creative practices and industries.   
@@ -58,13 +58,13 @@ Running a successful creative practice - whether an individual studio practice, 
 * negotiation and compromise; 
 * and elements of business strategy development. 
 
-### A. Learning Objectives
+### D. Learning Objectives
 1. Build a foundational knowledge and vocabulary of business concepts, laws and practices.  
 1. Become familiar with the ethics, best practices, and common pitfalls for each of these topics.  
 1. Practice applying these concepts for an individual's creative practice.  
 1. Engage in planning for post-degree success through writing assignments, participatory workshops, and the development of a draft a business plan.  
 
-### B. Prerequisite Knowledge
+### E. Prerequisite Knowledge
 * This course assumes no prior knowledge, business coursework or administrative experience.
 
 ## 2. Grading Policies
