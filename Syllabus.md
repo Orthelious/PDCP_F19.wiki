@@ -153,6 +153,7 @@ If you or anyone you know experiences any academic stress, difficult life events
 * If the situation is life-threatening, call the police: CMU Police: 412-268-2323 / Off campus: 911
 
 ## 4. Semester Schedule
+![](https://media.giphy.com/media/NNCi2tokE6KoE/giphy.gif)
 
 ### A. 8/30/2019
 ##### — TOPICS COVERED
