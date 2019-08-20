@@ -68,6 +68,8 @@ Running a successful creative practice - whether an individual studio practice, 
 * This course assumes no prior knowledge, business coursework or administrative experience.
 
 ## 2. Grading Policies
+![](https://media.giphy.com/media/3o7aTtRiVx75hwQTcY/giphy.gif)
+
 This course will have 12 assessments—one for each of our class sessions, minus the first day of class. Each assessment is worth 5 points for a total of 60 points. All assessments are pass/fail. 
 
 I can't emphasize enough that all assessments will be _**at the beginning of each class**_. There may be a required writing component as homework, but all submission and grading happens during class. Come to class, on-time, and you can easily pass the class. 
