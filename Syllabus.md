@@ -34,9 +34,11 @@ College of Fine Arts, Room 111
 * Email — General course updates
 
 ### Course Description
+![](https://media.giphy.com/media/dv3vNNQX4eCek/giphy.gif)  
+
 This course is intended to expose students studying in creative fields to the basic principles, skills and functions of business used every day in creative practices and industries.   
 
-Running  a successful creative practice - whether an individual studio practice, a temporary collaboration or commission, an incorporated business, or a non-profit - all require a foundational knowledge of basic organizational, legal, and financial structures and practices.
+Running a successful creative practice - whether an individual studio practice, a temporary collaboration or commission, an incorporated business, or a non-profit - all require a foundational knowledge of basic organizational, legal, and financial structures and practices.
 
 *Throughout this course, students can expect...*
 
@@ -66,6 +68,7 @@ Running  a successful creative practice - whether an individual studio practice,
 * This course assumes no prior knowledge, business coursework or administrative experience.
 
 ## 2. Grading Policies
+![](https://media.giphy.com/media/2YtTdoSEl4m4/giphy.gif)
 This course will have 12 assessments—one for each of our class sessions, minus the first day of class. Each assessment is worth 5 points for a total of 60 points. All assessments are pass/fail. 
 
 I can't emphasize enough that all assessments will be _**at the beginning of each class**_. There may be a required writing component as homework, but all submission and grading happens during class. Come to class, on-time, and you can easily pass the class. 
@@ -101,6 +104,7 @@ All assessments are pass/fail. Incomplete and/or late assessments will receive h
 ## 3. Class Policies
 
 ### A. Class Etiquette  
+![Dowager Countess, Downton Abbey](https://media.giphy.com/media/tI5T4zw7zVze8/giphy.gif)
 1. **Be on time** — Class starts at 1:30pm.
    
 1. **Be present**  — Engage with course content and engage with your classmates.
@@ -114,6 +118,7 @@ All assessments are pass/fail. Incomplete and/or late assessments will receive h
 *Students are encouraged to hold Instructor to these same standards of etiquette.*
 
 ### B. Attendance Policy
+![Sam the Eagle](https://media.giphy.com/media/2YtTdoSEl4m4/giphy.gif)
 * If you are tardy (1:45pm or later) three times, you will be marked down for **one absence**  
 * Three or more unexcused absences will result in the drop of **one letter grade**.  
 
