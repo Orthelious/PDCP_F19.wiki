@@ -1,0 +1,242 @@
+# 60350 Course Syllabus
+  
+Carnegie Mellon Course Number: 60-350    
+Meeting Time: Fridays 1:30pm » 4:20pm  
+Location: Frank-Ratchye STUDIO for Creative Inquiry  
+College of Fine Arts, Room 111
+Carnegie Mellon University
+Pittsburgh, PA 15213
+
+***Sections:***  
+
+* Course Information
+* Grading Policies
+* Class Policies
+* Schedule
+
+## 1. Course Information 
+### A. Instructor
+_Tom Hughes_  
+**Associate Director**, [Frank-Ratchye STUDIO for Creative Inquiry](http://studioforcreativeinquiry.org/)   
+College of Fine Arts, Room 111  
+**Adjunct Professor of Arts Management**, [CMU School of Art](http://www.art.cmu.edu)
+  
+
+**Contact**: thughes@cmu.edu  
+**Office Hours**: By appointment — [Click here to schedule an in-person meeting](https://www.cloudhq.net/meeting/thughes@andrew.cmu.edu)  
+**Pronouns**: He/Him/His  
+
+### B. Communication Tools:
+* GitHub — Course documents, lectures and resources
+* Canvas — Assignment submission and grading
+* Email — General course updates
+
+### Course Description
+This course is intended to expose students studying in creative fields to the basic principles, skills and functions of business used every day in creative practices and industries.   
+
+Running  a successful creative practice - whether an individual studio practice, a temporary collaboration or commission, an incorporated business, or a non-profit - all require a foundational knowledge of basic organizational, legal, and financial structures and practices.
+
+*Throughout this course, students can expect...*
+
+* to develop a starting knowledge of basic business concepts; 
+* to learn a foundational understanding of ethics and best practices in business; 
+* to develop problem-solving skill sets and methodologies for managing creative projects and programs; 
+* and to practice applying these learnings to their own creative practices. 
+
+*Topics covered will include, but are not limited to:* 
+
+* basic business structures; 
+* intellectual property; 
+* contracts and employment; 
+* methods for generating income and fundraising; 
+* financial management and taxes; 
+* marketing and communications; 
+* negotiation and compromise; 
+* and elements of business strategy development. 
+
+### A. Learning Objectives
+1. Build a foundational knowledge and vocabulary of business concepts, laws and practices.  
+1. Become familiar with the ethics, best practices, and common pitfalls for each of these topics.  
+1. Practice applying these concepts for an individual's creative practice.  
+1. Engage in planning for post-degree success through writing assignments, participatory workshops, and the development of a draft a business plan.  
+
+### B. Prerequisite Knowledge
+* This course assumes no prior knowledge, business coursework or administrative experience.
+
+## 2. Grading Policies
+This course will have 12 assessments—one for each of our class sessions, minus the first day of class. Each assessment is worth 5 points for a total of 60 points. All assessments are pass/fail. 
+
+I can't emphasize enough that all assessments will be _**at the beginning of each class**_. There may be a required writing component as homework, but all submission and grading happens during class. Come to class, on-time, and you can easily pass the class. 
+
+### A. Grading Breakdown
+	
+	60 points — Assessments 				
+	40 points - Default minimum for course
+	-----------
+	100 Points
+
+
+### B. Grading Scale for Course Grade**  
+	(A) — 90 to 100 points  
+	(B) — 80 to 89 points  
+	(C) — 70 to 79 points  
+	(D) — 60 to 69 points  
+	(R) — 59 points and below 
+  
+### C. Scoring Rubric for Assessments
+All assessments are pass/fail. Incomplete and/or late assessments will receive half-credit. 
+
+* **(P) Pass** — The graded activity was completed according to prompt. Full credit — 5 points. 
+
+* **(I) Incomplete/Late** — The The graded activity was either incomplete, did not follow prompt, and/or was submitted late. 2.5 points. 
+
+* **(F) Fail** — Student did not participate in the graded activity or schedule a make-up assignment. 0 Points.
+
+### D. Make-Up Assessment Policies
+* If you have an ***excused*** abscense, you may schedule office hours to complete the assessment *with no penalty (full 5 points)*
+* If you have an ***unexcused*** abscense, you may schedule office hours to complete the assignment for 
+
+## 3. Class Policies
+
+### A. Class Etiquette  
+1. **Be on time** — Class starts at 1:30pm.
+   
+1. **Be present**  — Engage with course content and engage with your classmates.
+   
+1. **Keep electronics in 'politeness mode'** — i.e. closed or face down and on silent. If you must use your electronics for an emergency, please go out in the hall.  
+
+1. **Respect for others is required** — No one gets to be rude or ramble. There will be no interrupting of or speaking over classmates. Threatening or aggressive language will not be tolerated. Students engaging in such behavior will be verbally warned, and if the behavior continues, asked to leave the classroom.   
+
+1. **Respect for identity** — For this course to have the intended impact, it is necessary that we all be ourselves (to the best of our ability). However someone identifies themselves as publicly in this course (gender expression or non-expression, social and/or economic status, professional goals, etc) is how they will be identified by their classmates and by their instructor. ***We do not debate someone's identity in this course, we empower it.***
+
+*Students are encouraged to hold Instructor to these same standards of etiquette.*
+
+### B. Attendance Policy
+* If you are tardy (1:45pm or later) three times, you will be marked down for **one absence**  
+* Three or more unexcused absences will result in the drop of **one letter grade**.  
+
+Please look at the semester schedule and see if you need to miss class for any excusable reason (religious observance, job interview, university-sanctioned event, etc.) and notify me as soon as possible.  
+
+We may be able to make alternative arrangements for completing assessments. If there are extenuating circumstances that require you to miss more than one class session, please come and discuss this issue with me **_in advance_** of your absence(s).   
+
+### C. Requests for Accomodations
+If you have a disability and have an accommodations letter from the Disability Resources office, I encourage you to discuss your accommodations and needs with me as early in the semester as possible. 
+
+I will work with you to ensure that accommodations are provided as appropriate. If you suspect that you may have a disability and would benefit from accommodations but are not yet registered with the Office of Disability Resources, I encourage you to contact them at access@andrew.cmu.edu.
+
+### D. Recording Policy
+No student may record any classroom activity without express written consent from me or a request via the Office of Disability Resources (access@andrew.cmu.edu)
+
+
+### E. Safer Spaces Policy
+I am dedicated to providing a harassment-free environment in the classroom for everyone, regardless of race, gender, gender identity and expression, sexual orientation, disability, physical appearance, body size, age, religion, or marital status. Harassment includes offensive comments related to any protected personal characteristic, deliberate intimidation, sustained disruption of speech, inappropriate physical contact, and unwelcome sexual attention.  
+
+Students asked to stop any harassing behavior are expected to comply immediately. If student continues to engage in harassing behavior, they will be ejected from the classroom. If you are being harassed, notice that someone else is being harassed, or have any other concerns, please contact me and/or Mark Cato in the School of Art Office. 
+
+### F. Support Resources
+**Take care of yourself.**  Do your best to maintain a healthy lifestyle this semester by eating well, exercising, avoiding drugs and alcohol, getting enough sleep and taking some time to relax. This will help you achieve your goals and cope with stress. All of us benefit from support during times of struggle. There are many helpful resources available on campus and an important part of the college experience is learning how to ask for help. Asking for support sooner rather than later is almost always helpful.
+
+If you or anyone you know experiences any academic stress, difficult life events, or feelings like anxiety or depression, we strongly encourage you to seek support. Counseling and Psychological Services (CaPS) is here to help: call 412-268-2922 and visit their website at [http://www.cmu.edu/counseling](http://www.cmu.edu/counseling). Consider reaching out to a friend, faculty or family member you trust for help getting connected to the support that can help.
+
+**If you or someone you know is feeling suicidal or in danger of self-harm, call someone immediately, day or night:**  
+
+* ACaPS: 412-268-2922  
+* Re:solve Crisis Network: 888-796-8226  
+* If the situation is life-threatening, call the police: CMU Police: 412-268-2323 / Off campus: 911
+
+## 4. Semester Schedule
+
+### A. 8/30/2019
+##### — TOPICS COVERED
+* Unit 0 — Course Introduction
+* Unit 1, Chapter 1 — Business Structures and Models
+
+##### — READING
+* Please review Unit 1, Chapters 2-4
+
+### B. 9/6/2019
+##### — TOPICS COVERED
+* Unit 1, Chapter 2 — Agency and Representation
+* Unit 1, Chapter 3 — Human Resources, Employment and Labor Law
+* Unit 1, Chapter 4 — Self-Employment and Independent Contracting
+
+##### — ASSESSMENT
+* Lightning Business Formation
+
+### C. 9/13/2019
+##### — TOPICS COVERED
+* Unit 2, Chapter 1 — 
+* Unit 2, Chapter 2 —
+
+##### — ASSESSMENT
+
+### D. 9/20/2019
+##### — TOPICS COVERED
+* Unit 2, Chapter 3 —
+* Unit 2, Chapter 4 —
+
+##### — ASSESSMENT
+
+### E. 9/27/2019
+##### — TOPICS COVERED
+Unit 3, Chapter 1 —
+Unit 3, Chapter 2 —
+
+##### — ASSESSMENT
+### F. 10/4/2019
+##### — TOPICS COVERED
+Unit 3, Chapter 3 —
+Unit 3, Chapter 4 —
+
+##### — ASSESSMENT
+
+### G. 10/11/2019
+*Half-Day*
+##### — TOPICS COVERED
+Unit 4, Chapter 1
+
+##### — ASSESSMENT
+
+### H. 11/1/2019
+##### — TOPICS COVERED
+Unit 4, Chapter 2 
+Unit 4, Chapter 3
+
+##### — ASSESSMENT
+
+### I. 11/8/2019
+##### — TOPICS COVERED
+Unit 4, Chapter 4
+Unit 4, Chapter 5
+
+##### — ASSESSMENT
+### J. 11/15/2019
+##### — TOPICS COVERED
+Unit 5, Chapter 1
+Unit 5, Chapter 2
+
+##### — ASSESSMENT
+### K. 11/22/2019
+##### — TOPICS COVERED
+Unit 5, Chapter 3
+Unit 5, Chapter 4
+
+##### — ASSESSMENT
+### L. 12/6/2019
+##### — TOPICS COVERED
+Unit 6, Chapter 1
+Unit 6 Chapter 2
+Unit 6, Chapter 3
+Unit 6, Chapter 4
+
+##### — ASSESSMENT
+### M. 12/13/2019 — Final Exam
+##### — TOPICS COVERED
+Unit 7, Chapter 1
+Unit 7, Chapter 2
+Unit 7 Chapter 3
+
+##### — ASSESSMENT
+
+
+
