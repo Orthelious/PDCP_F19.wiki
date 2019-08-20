@@ -11,26 +11,6 @@
 ***
 # Welcome to 60-350 Professional Development for Creative Practices!
 
-###### // COURSE INFORMATION
-**Course Number**: 60-350  
-**Meeting Days**: Friday   
-**Meeting Time:** 8:30am - 11:20am  
-**Location**: CFA-111 (Frank-Ratchye STUDIO for Creative Inquiry)  
-
-###### // INSTRUCTOR
-_Tom Hughes_  
-Associate Director, [Frank-Ratchye STUDIO for Creative Inquiry](http://studioforcreativeinquiry.org/)  
-College of Fine Arts, Room 111  
-Contact: thughes@cmu.edu  
-He/Him/His 
-
-Office hours by reservation. Please use [this link](https://www.cloudhq.net/meeting/thughes@andrew.cmu.edu)  to reserve a 30 minute time on my calendar: https://www.cloudhq.net/meeting/thughes@andrew.cmu.edu 
- 
-###### // COMMUNICATION TOOLS
-* GitHub — Course documents, lectures and resources   
-* Canvas — Assignment submission and grading  
-* Email — General course updates 
-
 ***
 
 ## Four Sections in this Unit:
@@ -81,35 +61,6 @@ Heinz College, Carnegie Mellon University
 * This is the 2nd offering of this course and the first time it is being offered for a full semester. 
 * The content of this course is designed based on the most common questions I receive from current students and CFA alumni. 
 
-#### — COURSE DESCRIPTION
-This course is intended to expose students studying in creative fields to the basic principles, skills and functions of business used every day in creative practices and industries. Supporting a creative practice - whether an individual studio practice, a temporary collaboration or commission, or an incorporated business or non-profit - all require a foundational knowledge of basic organizational, legal, and financial structures and practices. 
-
-Throughout this seminar-style course, students can expect to develop a starting knowledge of basic business concepts; learn a foundational understanding of ethics and best practices in business; develop problem-solving skill sets and methodologies for managing creative projects and programs; and practice applying these learnings to their own creative practices. Topics covered will include, but are not limited to: basic business structures; intellectual property; contracts and employment; methods for generating income and fundraising; financial management and taxes; marketing and communications; negotiation and compromise; and elements of business strategy development. 
-
-#### — LEARNING OBJECTIVES
-1. Build a foundational knowledge and vocabulary of business concepts, laws and practices.  
-1. Introduce the ethics, best practices, and common pitfalls for each of these topics.  
-1. Practice applying these concepts to an individual's creative practice.  
-1. Engage in planning for post-degree success through writing assignments, participatory workshops, and developing a business plan.  
-
-#### — PREREQUISITE KNOWLEDGE 
-* This course assumes no prior knowledge, business coursework or administrative experience.
-
-#### — CLASS ETIQUETTE  
-![](https://github.com/Orthelious/PDCP_Spring2019/blob/master/images/DowntonAbbey.gif)
-
-1. **Be on time** — Class starts at 8:30am.
-   
-1. **Be present**  — Engage with course content and engage with your classmates.
-   
-1. **Keep electronics in 'politeness mode'** — i.e. closed or face down and on silent. If you must use your electronics for an emergency, please go out in the hall.  
-
-1. **Politeness is required** — No one gets to be rude or ramble. There will be no interrupting of or speaking over classmates. Threatening or aggressive language will not be tolerated. Students engaging in such behavior will be verbally warned, and if the behavior continues, asked to leave the classroom.   
-
-1. **Respect for identity** — For this course to have the intended impact, it is necessary that we all be ourselves (to the best of our ability). How someone identifies themselves in this course (gender, sexuality, social and economic status, profession, etc) is how they will be identified by their classmates and their instructor. 
-
-*Students are encouraged to hold Instructor to these same standards of etiquette.*
-
 #### — OUR APPROACH
 ![](https://github.com/Orthelious/PDCP_Spring2019/blob/master/images/Eams_PowersofTen.gif)  
 [Charles and Ray Eames, Powers of Ten (1977)](https://www.youtube.com/watch?v=0fKBhvDjuy0)
@@ -119,7 +70,7 @@ Throughout this seminar-style course, students can expect to develop a starting 
 * Units will cover the essence of topics in business and professionalism and how they relate to creative practices. 
 * If there are topics you want to delve more deeply into, I am happy to suggest further readings or courses. 
 
-#### — A FEW GUIDING PHILOSOPHIES FOR THIS COURSE
+## — A FEW GUIDING PHILOSOPHIES FOR THIS COURSE
 #### » *All Career Paths are Valid*
 There are going to be endless opinions that you will hear/have heard throughout your life on what makes a great artist, an amazing designer, or a brilliant architect. If you choose to adhere to these standards, that is your choice. We will not debate or discuss the best career path in this course. Likewise, we will consider career success to be however an individual student defines it for themselves. 
 
@@ -169,17 +120,5 @@ This is the starting point. It is approaching business with only your interests 
 
 ### <a name="overview">// 3. Overview of Syllabus Administrata</a>
 
-*Let's head over the the syllabus to review our other class policies:*
+*Let's head over the syllabus to review our other class policies:*
 
-* [60-350 Course Syllabus, Spring 2019
-](https://github.com/Orthelious/PDCP_Spring2019/blob/master/course_documents/syllabus.md)
-* [60-350 Assignments and Grading Policies](https://github.com/Orthelious/PDCP_Spring2019/blob/master/course_documents/Assessments_and_GradingPolicies.md)  
-
-***
-### <a name="semester">// 4. Semester Schedule and Course Unit Overview</a>
-
-*Now, let's take a look at what we will be tackling this semester:*
-
-* [Course Units and Semester Schedule](https://github.com/Orthelious/PDCP_Spring2019/blob/master/course_documents/CourseUnits_and_Schedule.md)
-
-***
