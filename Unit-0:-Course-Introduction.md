@@ -116,7 +116,3 @@ This is the starting point. It is approaching business with only your interests 
 
 ***
 
-### <a name="overview">// 3. Overview of Syllabus Administrata</a>
-
-*Let's head over the syllabus to review our other class policies:*
-
