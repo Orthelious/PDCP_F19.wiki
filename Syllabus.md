@@ -74,7 +74,7 @@ Running a successful creative practice - whether an individual studio practice, 
 	
 4. **Communication Skills**  Going viral ain't common and it ain't easy. So how do we get our names out there? During this unit, we'll discuss the basics of building a marketing plan, how to work with media, networking and presentation skills. 
 	
-5. **Business Modeling**  
+5. **Business Models**  
 All of the subjects covered in prior units are all essential factors in a business, but to run a *successful* business you will need a plan. In this unit, we'll discuss the concept of business models and business plans—essentially putting all of our units together into one cohesive strategy. 
 
 
