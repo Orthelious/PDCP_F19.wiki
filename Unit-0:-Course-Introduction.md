@@ -112,7 +112,7 @@ For example, filing your individual taxes each year is something you can often d
 
 #### — SCOPE
 
-! [](https://media.giphy.com/media/zyclIRxMwlY40/giphy.gif)
+![](https://media.giphy.com/media/zyclIRxMwlY40/giphy.gif)
   
 Throughout each unit, we will address a number of different challenges that all creative practitioners must deal with. To keep things manageable and within the scope of this course, we're going to focus on three levels of problem-solving:
 
