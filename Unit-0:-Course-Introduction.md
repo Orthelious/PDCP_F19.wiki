@@ -86,7 +86,7 @@ If you want to work in a corporation, go for it. If you want to run an anti-capi
 
 #### *— THINK OF BUSINESS LIKE COOKING*
 
-![](https://media.giphy.com/media/8pUgs7JXe4LBK/giphy.gif)
+![](http://giphygifs.s3.amazonaws.com/media/5hrj42zCA1RoA/giphy.gif)
 
 I've spent a lot of time over the past year teaching myself to cook. One of my favorite books on the subject is [Salt Fat Acid Heat](https://www.simonandschuster.com/books/Salt-Fat-Acid-Heat/Samin-Nosrat/9781476753836) by Samin Nosrat. The basic premise is that mastering four basic factors will make food taste delicious. But these are just *elements* of good cooking. There is a world of amazing food that depends heavily on our culture, background, personal taste and preference—and our appetites.   
 
