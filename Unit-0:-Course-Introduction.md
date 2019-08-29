@@ -14,7 +14,7 @@
 ***Sections***  
 
 1. [Introductions](#intro)  
-2. [Syllabus Review]  (#syllabus)  
+2. [Syllabus Review](#syllabus)  
 2. [Course Framing and Approach](#framing)  
 
 ## <a name="intro">1. Introductions</a>
@@ -23,7 +23,7 @@
 
 ![](https://github.com/Orthelious/PDCP_F19/blob/master/images/IMG_2070.jpg?raw=true) 
 
-###_Tom Hughes_  
+### _Tom Hughes_  
 **Associate Director**  
 [Frank-Ratchye STUDIO for Creative Inquiry](http://studioforcreativeinquiry.org/)   
 College of Fine Arts, Room 111  
@@ -38,7 +38,7 @@ Heinz College, Carnegie Mellon University
 * [Bachelor of Fine Arts](https://www.bgsu.edu/arts-and-sciences.html) (BFA), 2008   
 	Bowling Green State University
 * A few of the places I've worked for and worked with:  
-[Assemble](http://assemblepgh.org/), [Attack Theatre](https://www.attacktheatre.com/), [ATONATON](https://atonaton.com/), [Bunker Projects](http://www.bunkerprojects.org/), [Contemporary Craft](https://contemporarycraft.org/) [Conflict Kitchen](https://www.conflictkitchen.org/), [The Drift](http://www.the-drift.org/), T[he Mattress Factory](https://www.mattress.org/), [The Processing Foundation](https://processingfoundation.org/), [Prototype](https://prototypepgh.com/), [VIA Festival](http://www.via-festival.com/), [The Wick Editor](http://wickeditor.com/). 
+[Assemble](http://assemblepgh.org/), [Attack Theatre](https://www.attacktheatre.com/), [ATONATON](https://atonaton.com/), [Bunker Projects](http://www.bunkerprojects.org/), [Contemporary Craft](https://contemporarycraft.org/), [Conflict Kitchen](https://www.conflictkitchen.org/), [The Drift](http://www.the-drift.org/),[The Mattress Factory](https://www.mattress.org/), [The National Endowment for the Arts](https://www.arts.gov/), [The Processing Foundation](https://processingfoundation.org/), [Prototype](https://prototypepgh.com/), [VIA Festival](http://www.via-festival.com/), [The Wick Editor](http://wickeditor.com/). 
 
 
 ### B. WHO ARE YOU?
@@ -77,19 +77,31 @@ Heinz College, Carnegie Mellon University
 
 ### C. A Few Guiding Philosophies
 ####  *— ALL CAREER PATHS ARE VALID*
+
+![](https://media.giphy.com/media/Qg9Scw3SIq88/giphy.gif)
+
 There are going to be endless opinions that you will hear/have heard throughout your life on what makes a great artist, an amazing designer, or a brilliant architect. If you choose to adhere to these standards, that is your choice. We will not debate or discuss the best career path in this course. Likewise, we will consider career success to be however an individual student defines it for themselves. 
 
 If you want to work in a corporation, go for it. If you want to run an anti-capitalist social movement, do it. If you want to be an art world gallery star, rad. If you want to be a hermit in the woods, awesome. Any of the units we cover in this course can apply to whatever career direction you want to take, but we will not debate which is the best. 
 
 #### *— THINK OF BUSINESS LIKE COOKING*
+
+![](https://media.giphy.com/media/8pUgs7JXe4LBK/giphy.gif)
+
 I've spent a lot of time over the past year teaching myself to cook. One of my favorite books on the subject is [Salt Fat Acid Heat](https://www.simonandschuster.com/books/Salt-Fat-Acid-Heat/Samin-Nosrat/9781476753836) by Samin Nosrat. The basic premise is that mastering four basic factors will make food taste delicious. But these are just *elements* of good cooking. There is a world of amazing food that depends heavily on our culture, background, personal taste and preference—and our appetites.   
 
 Business is very much the same way. We're going to discuss how business works and go through many of the best practices—but how you best apply these factors to your practice depends on your background, your tastes, your needs.  
 
 #### — *THE CORRECT ANSWERS ≠ THE RIGHT ANSWERS* 
+
+![](https://media.giphy.com/media/ntX3HgjqTotdS/giphy.gif)
+
 The units we will cover throughout the semester are frameworks, guidelines, skills, and concepts for achieving success in creative practices. These are not *rules*. So, while an answer may be *correct* and match best practices, that does not make it automatically the *right* answer for your practice. 
 
 #### — *BE YOURSELF*   
+
+![](https://media.giphy.com/media/ZcQquyvIRIao98jz8c/giphy.gif)
+
 Please consider this class a safe space, once a week, for three hours, to explore what you want to do with your life and creative practice. Ask the questions that are difficult, that feel dumb, or that feel intimidating to ask out loud. My goal in this class is not to turn you into the perfect businessperson, but to empower you.
 
 ### D. Some Thoughts on Scope and Scale
@@ -99,7 +111,10 @@ A number of the business concepts we will cover in this course will seem simple 
 For example, filing your individual taxes each year is something you can often do on your own, but filing taxes for a corporation, correctly, will almost always require the aid of a certified accountant. 
 
 #### — SCOPE
-Throughout each unit, we will address a number of different challenges that all creative practioners must deal with. To keep things manageable and within the scope of this course, we're going to focus on three levels of problem-solving:
+
+! [](https://media.giphy.com/media/zyclIRxMwlY40/giphy.gif)
+  
+Throughout each unit, we will address a number of different challenges that all creative practitioners must deal with. To keep things manageable and within the scope of this course, we're going to focus on three levels of problem-solving:
 
 1. **DIY** — Do It Yourself. Take an online class. Google it. This is the default starting point. 
 
@@ -108,7 +123,10 @@ Throughout each unit, we will address a number of different challenges that all 
 3. **Engage a Professional** — Often it’s necessary to call in an expert. Lawyers, accountants, insurance agents—working with the right professional can save you money, reduce risk, and enable you to take on more challenging endeavors.   
 
 #### — SCALE
-To place units in a real world context, we're going to discuss topics in relation to three different scales:
+
+![](https://media.giphy.com/media/RD2QCZt9y0Wm4/giphy.gif)
+
+To place units in a real-world context, we're going to discuss topics in relation to three different scales:
 
 ###### // **The Individual Level**  
 *“I’m a loner Dottie, a rebel,” Pee-Wee Herman.*   
