@@ -12,13 +12,13 @@
 1.  [Human Resources, Employment and Labor Law](#hreall)  
 1.  Self-Employment and Independent Contracting  
 
-## <a name="bsm">1. Business Structures and Models</a>
+# <a name="bsm">1. Business Structures and Models</a>
 *Two topics in this chapter:*  
 
 A. [Introduction to business structures and models](#ibsm)  
 B. [Common business structures](#cbs)  
 
-### <a name="ibsm">A. Introduction to Business Structures and Models</a>
+## <a name="ibsm">A. Introduction to Business Structures and Models</a>
 How do we work together? 
 ![](https://github.com/Orthelious/PDCP_Spring2019/blob/master/images/madmax_interaction.gif)
 ![](https://media.giphy.com/media/Z3v2PCGa0eW9q/giphy.gif)
@@ -65,7 +65,7 @@ In its simplest form, a good business model literally tells us what a business's
 
 ***
 
-### <a name="cbs">B. Common Business Structures</a>  
+## <a name="cbs">B. Common Business Structures</a>  
 
 Time to get down to business! (groan. I'll see myself out). 
 
