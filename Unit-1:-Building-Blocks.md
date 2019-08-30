@@ -124,7 +124,7 @@ We're going to focus on 5 different factors that every business structure has wi
 * **[F]inance and taxes** — What options does a business have to raise and/or make money? What is the tax burden for the owner(s)?
 
 
-* **[O]wnership** — Who owns this thing? What does powers and responsibilities ownership come with? 
+* **[O]wnership** — Who owns this thing? What powers and responsibilities does ownership come with? 
 * **[C]ontrol** — How are decisions made?
 * **[R]isk** — Who's assets are at risk? Who is personally responsible?
 * **[E]stablishment** — What is the minimum requirement for forming this business structure?
