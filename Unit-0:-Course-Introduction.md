@@ -133,15 +133,17 @@ To place units in a real-world context, we're going to discuss topics in relatio
 
 This is the starting point. It is approaching business with only your interests in mind. You are the sole beneficiary of your work, but you are also solely responsible for all aspects of your business.
 
-![](https://github.com/Orthelious/PDCP_Spring2019/blob/master/images/german.png)
-	*My example: [Vanessa German](http://pavelzoubok.com/artist/vanessa-german/)*
+![TerryBoyd](https://images.squarespace-cdn.com/content/v1/5b325f227e3c3acb91e2101a/1539699950797-H2D3618IDHNKZ3R784NB/ke17ZwdGBToddI8pDm48kBa-4ou7PhaySbvdKx4JiHB7gQa3H78H3Y0txjaiv_0fDoOvxcdMmMKkDsyUqMSsMWxHk725yiiHCCLfrh8O1z5QPOohDIaIeljMHgDF5CVlOqpeNLcJ80NK65_fV7S1UR6EKtv64VEaKOQKbkP6L0tGZdBzMcesFo1ZiiTkuMa4ZDqXZYzu2fuaodM4POSZ4w/014.png?format=2500w)
+	*My example: [Terry Boyd](https://www.terrenceboyd.com/)* 
+* Terry received his BFA from the CMU School of Art ( I also went to graduate school with him).
 
 ###### // **The Small Group Level**  
 
 In this OoM, the focus is on how to form a working group and operate at the small business level. What business structures will work best? How are decisions made? What if the relationship between group members sours?  
 
-![](https://github.com/Orthelious/PDCP_Spring2019/blob/master/images/hypehnlabs.png)
-	*My example: [Hyphen Labs](http://www.hyphen-labs.com/)*
+![](http://institutefornewfeeling.com/images/home/2.jpg)
+	*My example: [The Institute for New Feeling](http://www.hyphen-labs.com/)*
+* The Institute for New Feeling is comprised of members Scott Andrew (CMU MFA 2013), Agnes Bolt (CMU MFA 2012) and Nina Sarnelle (CMU MFA 2012). 
 
 
 ###### // **The Large Group Level** — To differentiate this from the Small Group, we’re going to consider a large group to be more than 50 employees/members. How are decisions made when working within a large corporation? What effect does massive size have on conducting business?   
