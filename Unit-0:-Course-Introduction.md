@@ -148,8 +148,8 @@ In this OoM, the focus is on how to form a working group and operate at the smal
 
 ###### // **The Large Group Level** — To differentiate this from the Small Group, we’re going to consider a large group to be more than 50 employees/members. How are decisions made when working within a large corporation? What effect does massive size have on conducting business?   
 
-![](https://github.com/Orthelious/PDCP_Spring2019/blob/master/images/olafur.png)
-	*My example: [Olafur Eliasson](https://olafureliasson.net/)*
+![](https://j.gifs.com/0YOnn3.gif)
+	*My example: Kevyn McPhail (CMU Arch) [Kevyn McPhail](http://www.kevynmc.com/)*
 
 ***
 
