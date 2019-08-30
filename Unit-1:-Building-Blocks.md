@@ -375,7 +375,7 @@ This is ***Important to remember.*** When you form a non-profit you are surrendi
 - Plus additional filing with the Internal Revenue Service.
 
 
-*One last time, let's look at our creative entities. Where could a corporate structure work?*
+*One last time, let's look at our creative entities. Where could a nonprofit corporate structure work?*
  
 * A fine art gallery?	
 * A metropolitan museum?	
