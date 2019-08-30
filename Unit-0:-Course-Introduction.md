@@ -4,7 +4,7 @@
 
 ![Bear](https://github.com/Orthelious/ProfDevCreativePractices_Spring2019/blob/master/images/BearWave.gif?raw=true)
 
-######  *// Before we get started, a short video to set the tone for this course:*
+### // Before we get started, a short video to set the tone for this course:*
 
 [![](https://github.com/Orthelious/PDCP_Spring2019/blob/master/images/MikeMonteiro_FuckYouPayMe.png)](https://youtu.be/6h3RJhoqgK8?t=60)
 [Mike Monteiro "Fuck You, Pay Me"](https://youtu.be/6h3RJhoqgK8?t=60)
