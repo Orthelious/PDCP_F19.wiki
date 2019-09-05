@@ -127,8 +127,8 @@ We're going to focus on 5 different factors that every business structure has wi
 
 
 * **[O]wnership** — Who owns this thing? What powers and responsibilities does ownership come with? 
-* **[C]ontrol** — How are decisions made?
 * **[R]isk** — Who's assets are at risk? Who is personally responsible?
+* **[C]ontrol** — How are decisions made?
 * **[E]stablishment** — What is the minimum requirement for forming this business structure?
 
 *Wait... the FORCE! I feel a metaphor coming on...*
