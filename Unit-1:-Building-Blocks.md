@@ -483,7 +483,7 @@ For each of these examples, try to guess how many parties are involved and what 
 
 ## <a name="agency">B. Defining Agency</a>
 
-The relationships in the prior examples all represent contain some form of an agency relationship. 
+The relationships in the prior examples all represent some form of an agency relationship. 
 
 ### A1 — What is agency?
 
@@ -493,9 +493,11 @@ An agency relationship is **fiduciary** in nature, and the actions and words of 
 
 #### *// Why is Agency Important?*
 
-2. **Augmentation** — You can augment your creative practice utilizing the skills and knowledge of someone who does. 
-3. **Representation** — You can enable someone who can carry out your wishes and who has your best interests in mind.
-4. **Employment** — Understanding agency is an essential aspect of being an employee and/or employer and knowing whether someone is an employee or an independent contractor.
+2. **Augmentation** — You can augment your creative practice utilizing the skills and knowledge of others. 
+
+3. **Representation** — You can empower someone to carry out your wishes and who has your best interests in mind.
+
+4. **Employment** — The Understanding agency is an essential aspect of being an employee and/or employer and knowing whether someone is an employee or an independent contractor.
 
 ### A2 — Some Helpful Definitions
 * **FIDUCIARY** — A legal and/or ethical relationship of trust. A person in a fiduciary relationship is obligated to act in the best interest of another.
@@ -533,7 +535,7 @@ An agency relationship is **fiduciary** in nature, and the actions and words of 
 
 1. **AGENT WITH INTEREST** — The agent possesses interest (owns or controls) some aspects of the Principal’s business.  
 
-	This is an agent with some skin in the game. They will benefit personally from acting as an agent for your business. For example: if your gallerist receives a 10% commission on each sale, they are more incentivized to make that sale for a greater value. 
+	This is an agent with some skin in the game. They will benefit personally from acting as an agent for your business. For example: If an agent representing a author's new book is also a contributing writer, their decision-making will be affected more so than if they had no ownership over the product.  
 
 	![](https://media.giphy.com/media/9VgjNuWqdC7QmLtLcX/giphy.gif)
 
@@ -587,7 +589,7 @@ i.e. How much authority can an agent operate with on the Principal's behalf?
 	*Two types:*
 	* **Actual Authority** — The principal assigns express or implied powers to 
 the agent.
-	* **Apparent Authority** — The principal, knowingly or mistakenly, permits an agent to act with authority they were never expressly granted. (This is where agency by estoppel comes in.)
+	* **Apparent Authority** — The principal, knowingly or mistakenly, permits an agent to act with authority they were never expressly granted. (This is where agency by estoppel could come into play.)
 
 4. **LIABILITY**
 *Can you be held responsible for an agent's actions?*
