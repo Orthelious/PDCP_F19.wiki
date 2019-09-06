@@ -1,4 +1,4 @@
-###### << [Course Introduction](https://github.com/Orthelious/PDCP_F19/wiki/Unit-0:-Course-Introduction) | [Unit Two](https://github.com/Orthelious/PDCP_F19/wiki/Unit-Two-%E2%80%94-Making,-Taking,-Sharing-and-Stealing) >>
+###### << [Course Introduction](https://github.com/Orthelious/PDCP_F19/wiki/Unit-0:-Course-Introduction) | [Unit Two](https://github.com/Orthelious/PDCP_F19/wiki/Unit-2:-Intellectual-Property) >>
 
 # Building Blocks
 ### _A primer on how to form a business and understanding your business relationships with others_
@@ -609,6 +609,9 @@ the agent.
 8. [*Space Program · Tom Sachs* ](https://www.youtube.com/watch?v=fdXEe7VIfZk)
 
 # <a name="hreall"> 3. Human Resources, Employment and Labor Law</a>
+
+[~ Back to Table of Contents ~](#table)
+
 *Four sections in this chapter*
 
 A. [The Employer/Employee Relationship](#empemp)  
@@ -799,6 +802,8 @@ Ah... internships. It is my opinion that internships (unless you're receiving co
 
 
 # <a name="self">4. Self-Employment and Independent Contracting</a>
+
+[~ Back to Table of Contents ~](#table)
 
 This is a brief chapter. The goal here is to draw a distinction between a traditional employee and an independent contractor. 
 
