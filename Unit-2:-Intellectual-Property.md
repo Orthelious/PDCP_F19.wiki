@@ -11,8 +11,8 @@ In this unit we will cover the legal definitions of IP, the rights that you have
 
 1. [Introduction to Intellectual Property](#intro)  
 1. [IP Protections and Artists Rights](#two)  
-1. Licensing and Royalties  
-1. Permissions, Derivatives, and Fair Use  
+1. [Licensing and Royalties](#lar)  
+1. [Permissions, Derivatives, and Fair Use](#per)  
 
 # <a name="intro">Chapter One: Introduction to Intellectual Property</a>
 In brief, this chapter is a primer on what constitutes **intellectual property**, the rights that you have, and how to IP can affect your practice. 
@@ -644,7 +644,7 @@ License and royalty agreements acutally protect *both parties*
 
 * **Arbitration** (We’ll cover this in the Contracts Unit)
 
-# Chapter Four: Permissions, Derivatives, and Fair Use
+# <a name="per">Chapter Four: Permissions, Derivatives, and Fair Use</a>
 
 OK, so up to now it would seem like the only way to use someone's work is to pay for it or just steal it—*but there is another way*
 
