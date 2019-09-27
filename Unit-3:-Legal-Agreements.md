@@ -190,12 +190,10 @@ different people, it probably was.
 The website [Law Insider](https://www.lawinsider.com/) offers access to millions of contracts for you to peruse. It's a great resource for looking up contractual language or for finding sample contracts in the industry. 
 
 # <a name="contract">Chapter Two: Essential Elements of Contracts</a>
-*Four sections to this topic:*
+*Two sections to this chapter:*
 
 A. General contract guidance  
 B. Common contract elements  
-C. How a contract can end  
-D. A few parting thoughts  
 
 ## A. General contract guidance
 
