@@ -11,8 +11,8 @@ Get it in writing! This unit is all about how we make agreements concrete and le
 
 1. [Standards for Legal Agreements](#agree)
 1. [Essential Elements of Contracts](#contract)
-1. Breach, Enforcement, and Litigation
-1. Negotiation Skills
+1. [Breach, Enforcement and Litigation](#enforce)
+1. [Negotiation Skills](#negotiate)
 
 # <a name="agree">Chapter One: Standards for Legal Agreements</a>
 
@@ -431,7 +431,7 @@ Impossibility of performance occurs when something happens after formation of th
 Frustration of purpose is when events occur or circumstances arise which substantially frustrate a party’s purpose in entering the contract. The party seeking relief must not have been at fault or have caused the frustration. In addition, similar to impossibility, the non-occurrence of the event that frustrated the purpose must have been a basic assumption upon which the contract was made.
 
 
-# Chapter Four: Negotiation Skills
+<a name="negotiate"># Chapter Four: Negotiation Skills</a>
 
 ![](https://media.giphy.com/media/3o6Zt0fifTY4hRIUdG/giphy.gif)
 
