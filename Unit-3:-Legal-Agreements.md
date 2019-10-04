@@ -431,7 +431,7 @@ Impossibility of performance occurs when something happens after formation of th
 Frustration of purpose is when events occur or circumstances arise which substantially frustrate a party’s purpose in entering the contract. The party seeking relief must not have been at fault or have caused the frustration. In addition, similar to impossibility, the non-occurrence of the event that frustrated the purpose must have been a basic assumption upon which the contract was made.
 
 
-<a name="negotiate"># Chapter Four: Negotiation Skills</a>
+# <a name="negotiate">Chapter Four: Negotiation Skills</a>
 
 ![](https://media.giphy.com/media/3o6Zt0fifTY4hRIUdG/giphy.gif)
 
