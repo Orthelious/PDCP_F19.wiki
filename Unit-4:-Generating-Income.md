@@ -16,10 +16,10 @@ Before we can dive into the nitty-gritty of earning money, we need to have a dis
 
 *Two Sections:*
 
-A. Introduction to Financial Concepts  
+A. Introduction to Financial Terminology  
 B. Introduction to Financial Reports
 
-## A. Introduction to Financial Concepts
+## A. Introduction to Financial Terminology
 In order to dive into the different aspects of the finance unit, such as sales, fundraising, etc. we need to first understand some basic terminology and concepts: 
 
 ### A1 — Assets and Liabilities
