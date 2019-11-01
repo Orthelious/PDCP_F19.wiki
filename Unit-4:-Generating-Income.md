@@ -149,33 +149,34 @@ comes in and out over a specific period of time.
 * It's a necessary aspect of a nonprofit's annual reporting requirements. 
 
 # <a name="fund">Chapter Two: Fundraising</a>
-We're going to discuss four different methods for **raising funds.** In this topic we'll cover:
+We're going to discuss four different methods for **raising funds.** In this topic we'll cover:  
 
-A. Debt Financing
-B. Investments
-C. Gifts
-D. Grants
+A. Debt Financing  
+B. Investments   
+C. Gifts  
+D. Grants  
 
 ## A. Debt Financing
+
+![](https://media1.giphy.com/media/sTrctjVpVXJsI/giphy.gif)
 
 Put simply, debt financing is:
 
 * A way to raise money
-* When people give you money, but you don’t give up ownership
-* You usually have to pay the money back plus the interest.
+* An arrangement where someone gives you money with the expectation of return plus interest.
 * The most common type of debt financing is a **loan.**
 
-###### Pros:
+### *Pros:*
 * You can raise money without having to give up ownership in your business.
 * Loan payments are usually predictable and can be planned for.
 * You can live beyond your means.
 
-###### Cons:
-* It’s hard to get a good loan without collateral (next slide.)
-* Loan payments can deplete your cash.
-* Lender’s have no real stake in your success. They just want to get paid.
-* In the end, because of interest, you end up paying more.
-* Defaulting (failing to pay) on a loan can have serious consequences.
+### *Cons:*
+* It’s hard to get a good loan without collateral (i.e. assets)
+* Loan payments can deplete your cash flow.
+* Lenders have no real stake in your success. They just want to get paid.
+* In the end, because of interest, you will end up paying more.
+* Defaulting (failing to pay) on a loan can have serious consequences such as damaging your credit score or resulting in litigation.
 
 ### A1 — The Elements of a Loan:
 * **Collateral** — Something pledged as security of a payment.
@@ -195,26 +196,28 @@ Loans)
 * **Amortized Loan** — A loan with schedule payments that consists of both the principal
 and the interest.
 * **Deferred Payment Loan** — A loan where the borrower is allowed to have the money
-now, but start to make payments at an agreed upon future date.
+immediately, but start to make payments at an agreed upon future date. This is essentially how your student loans work.
 * **Bond** — This is used in investments. You (The investor) loan a company (the bond issuer)
-the principal and they pay you the interest on a regular basis.
+the principal and they pay *you* the interest on a regular basis.
 * **Line of credit** — A preset amount a lender or bank has agreed to give you. You can draw
 from it when you need it, up to the maximum amount. This is what Credit Cards are for.
 
 ## B. Investments
-*For our purposes we're going to define investments as follows:*
+
+![](https://media.giphy.com/media/ZwEUQSPb5gAKZXZBll/giphy.gif)
 
 ### B1 — Overview
 
 >**Investment**: Trading a percentage of ownership for money.
 
 ***Why do people invest in a company?***
+
 * To have access to company profits without doing the work.
 * To exercise some control over the company.
 
 ***Why do companies want investors?***
-* It’s an option to raise funds without resorting to debt financing, selling off
-assets, or cutting expenses.
+
+* It’s an option to raise funds without resorting to debt financing, selling off assets, or cutting expenses.
 
 ### B2 — Two common investment situations
 1. **Equity**
@@ -228,10 +231,11 @@ C Corps
 * Shareholders are not responsible (or have limited responsibility) for losses.
 * This option is only available to publicly traded companies!
 
-THE DIFFERENCE BETWEEN PUBLICLY TRADED STOCK AND EQUITY SHARES IS
-[IMPORTANT…](https://www.sec.gov/news/press-release/2018-226)!
+The difference between publicly traded stock and equity shares is [IMPORTANT…](https://www.sec.gov/news/press-release/2018-226)!
 
 ## C. Gifts
+
+![](https://media.giphy.com/media/wHBFK9UOjdAymkgbwX/giphy.gif)
 
 ### C1 — In General
 *For our purposes we're going to define gifts as follows:*
@@ -265,6 +269,10 @@ the organization!
 * **Permanently Restricted** — Org can’t spend the principal, but any interest the gift generates, they can spend. This is what powers endowments.
 
 ## D. Grants
+
+![](https://media.giphy.com/media/PMPyp9aEhBC24/giphy.gif)
+![](http://giphygifs.s3.amazonaws.com/media/12pouw5oa0cA6s/giphy.gif)
+![](http://giphygifs.s3.amazonaws.com/media/pMK9wGu4WNHlC/giphy.gif)
 
 ### D1 — Grant Basics
 *For our purposes, we're going to define grants the following way:*
@@ -357,7 +365,7 @@ org enables you to use their non-profit status, for a fee, to accept donations
 and apply for grants.
 	* Example: [Fractured Atlas](https://www.fracturedatlas.org/)
 
-### D6 — he Grant Proposal Process
+### D6 — The Grant Proposal Process
 *Each grant maker is slightly different, but here is the general process:*
 
 1. Come up with a fundable idea
@@ -422,7 +430,7 @@ This is the first of two units on the concept of **earned income**. Prior units 
 
 *» How is this different from contributed income like gifts and grants?*
 
-*» How is this different from the capital received from from investments and loans?*
+*» How is this different from the capital received from investments and loans?*
 
 ##### According to the IRS, there are two ways to get earned income:
 * You work for someone who pays you
