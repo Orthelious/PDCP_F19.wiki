@@ -618,6 +618,8 @@ similar? How is it different?
 pay higher taxes?!
 * **Type of deliverables** — What are you delivering to the client? What is the value of that deliverable? Is it full IP transfer? Is it just a consultation?
 
+[Workshop: But At What Cost?!](https://github.com/Orthelious/workshops/blob/master/ButAtWhatCost.md)
+
 # Chapter 4: Proposal Writing and Budgeting Basics
 
 *A quick definition:*
