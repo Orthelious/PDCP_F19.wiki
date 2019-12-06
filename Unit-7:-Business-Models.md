@@ -96,3 +96,13 @@ What are the external factors that affect our model? (We'll cover this more in t
 
 
 [°Adapted from *Business Model Generation* by Alexander Osterwalker and Yves Pigneur]
+
+## Final Activity!
+
+For our final meeting, I want you to pitch your creative practice Shark-Tank-Style.
+
+![](https://media.giphy.com/media/65MoQpbZA9fdwy68Mx/giphy.gif)
+
+You will have less than 3 minutes to pitch your creative idea to your peers, who in this case will be the sharks (investors). Use the sections above to think through how you want to do your pitch. There will be probing questions!
+
+![](https://media.giphy.com/media/l4EoTQnVWr0vcjc08/giphy.gif) 
