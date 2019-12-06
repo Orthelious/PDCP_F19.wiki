@@ -57,9 +57,7 @@ We're going to use the following framework from *Business Model Generation* by A
 ![](https://github.com/Orthelious/PDCP_Spring2019/blob/master/images/e1_businessmodelsimplified.jpg)
 
 ## Business Plans
-Business Models are the theory,business plans are... well... the plan. Our final project for this course is going to be a personalized business plan. 
-
-Here are the elements I'm going to require°:
+Business Models are the theory, business plans are... well... the plan. Here is an example outline of what would be found in a business plan:
 
 ### 1. Executive Summary
 * Who are you?
